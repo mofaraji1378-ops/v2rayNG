@@ -19,7 +19,7 @@ android {
     // Keep the override for builds that intentionally select a different NDK.
     ndkVersion = providers.gradleProperty("NDK_VERSION").getOrElse("30.0.16248370")
 
-    defaultConfig 
+    defaultConfig {
     applicationId = "ir.morteza.vpn"
         minSdk = 24
         targetSdk = 37
